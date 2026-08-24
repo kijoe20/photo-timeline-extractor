@@ -1,0 +1,12 @@
+name: photo-timeline-extractor
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - libheif
+  - libde265
+  - libjpeg-turbo
+  - pip:
+    - Pillow>=10.0.0
+    - pillow-heif>=0.13.0
