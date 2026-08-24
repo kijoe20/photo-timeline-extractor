@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment directories
+.venv/
+venv/
+ENV/
+env/
+
+# Python test / cache
+.pytest_cache/
+.mypy_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Project output
+# Ignore generated Timeline output but do not ignore user photos
+Timeline.json
+
+# Environment variables
+.env
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
